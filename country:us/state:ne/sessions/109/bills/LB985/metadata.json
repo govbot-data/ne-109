@@ -410,8 +410,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 29, 2026",
-    "NE_REF_COM": "Judiciary Committee",
-    "NE_PRIORITIZER": "Speaker Arch"
+    "NE_REF_COM": "Judiciary Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

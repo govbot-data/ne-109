@@ -440,8 +440,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 23, 2026",
-    "NE_REF_COM": "Nebraska Retirement Systems Committee",
-    "NE_PRIORITIZER": "Nebraska Retirement Systems Committee"
+    "NE_REF_COM": "Nebraska Retirement Systems Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

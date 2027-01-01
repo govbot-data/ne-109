@@ -698,8 +698,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 17, 2026",
-    "NE_REF_COM": "Agriculture Committee",
-    "NE_PRIORITIZER": "Senator Dorn"
+    "NE_REF_COM": "Agriculture Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

@@ -751,8 +751,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 26, 2026",
-    "NE_REF_COM": "Transportation and Telecommunications Committee",
-    "NE_PRIORITIZER": "Transportation and Telecommunications Committee"
+    "NE_REF_COM": "Transportation and Telecommunications Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

@@ -612,8 +612,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "March 06, 2025",
-    "NE_REF_COM": "Judiciary Committee",
-    "NE_PRIORITIZER": "Senator Lonowski"
+    "NE_REF_COM": "Judiciary Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

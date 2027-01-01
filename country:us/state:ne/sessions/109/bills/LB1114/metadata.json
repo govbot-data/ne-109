@@ -995,8 +995,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 10, 2026",
-    "NE_REF_COM": "Urban Affairs Committee",
-    "NE_PRIORITIZER": "Urban Affairs Committee"
+    "NE_REF_COM": "Urban Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

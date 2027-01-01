@@ -155,8 +155,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 30, 2025",
-    "NE_REF_COM": "Government, Military and Veterans Affairs Committee",
-    "NE_PRIORITIZER": "Senator Meyer, F."
+    "NE_REF_COM": "Government, Military and Veterans Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

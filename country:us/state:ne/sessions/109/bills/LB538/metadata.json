@@ -814,8 +814,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 03, 2025",
-    "NE_REF_COM": "Education Committee",
-    "NE_PRIORITIZER": "Senator Sanders"
+    "NE_REF_COM": "Education Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

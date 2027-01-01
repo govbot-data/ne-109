@@ -1435,8 +1435,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 06, 2025",
-    "NE_REF_COM": "Health and Human Services Committee",
-    "NE_PRIORITIZER": "Senator DeBoer"
+    "NE_REF_COM": "Health and Human Services Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

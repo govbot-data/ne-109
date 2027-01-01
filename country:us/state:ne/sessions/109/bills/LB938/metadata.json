@@ -430,8 +430,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 12, 2026",
-    "NE_REF_COM": "Revenue Committee",
-    "NE_PRIORITIZER": "Senator Storm"
+    "NE_REF_COM": "Revenue Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

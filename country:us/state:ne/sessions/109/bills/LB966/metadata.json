@@ -402,8 +402,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 17, 2026",
-    "NE_REF_COM": "Education Committee",
-    "NE_PRIORITIZER": "Senator Hunt"
+    "NE_REF_COM": "Education Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

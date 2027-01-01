@@ -506,8 +506,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 21, 2026",
-    "NE_REF_COM": "Natural Resources Committee",
-    "NE_PRIORITIZER": "Natural Resources Committee"
+    "NE_REF_COM": "Natural Resources Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

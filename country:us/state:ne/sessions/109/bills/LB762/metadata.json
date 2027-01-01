@@ -621,8 +621,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 24, 2026",
-    "NE_REF_COM": "Banking, Commerce and Insurance Committee",
-    "NE_PRIORITIZER": "Senator Dungan"
+    "NE_REF_COM": "Banking, Commerce and Insurance Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

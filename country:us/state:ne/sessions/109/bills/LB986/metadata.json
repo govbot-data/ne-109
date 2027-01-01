@@ -456,8 +456,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 04, 2026",
-    "NE_REF_COM": "Executive Board",
-    "NE_PRIORITIZER": "Speaker Arch"
+    "NE_REF_COM": "Executive Board"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

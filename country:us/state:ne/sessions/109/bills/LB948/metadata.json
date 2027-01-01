@@ -509,8 +509,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 27, 2026",
-    "NE_REF_COM": "Agriculture Committee",
-    "NE_PRIORITIZER": "Agriculture Committee"
+    "NE_REF_COM": "Agriculture Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

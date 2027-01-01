@@ -486,8 +486,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 02, 2026",
-    "NE_REF_COM": "General Affairs Committee",
-    "NE_PRIORITIZER": "General Affairs Committee"
+    "NE_REF_COM": "General Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

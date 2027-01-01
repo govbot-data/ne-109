@@ -810,8 +810,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "March 10, 2025",
-    "NE_REF_COM": "Business and Labor Committee",
-    "NE_PRIORITIZER": "Senator Hallstrom"
+    "NE_REF_COM": "Business and Labor Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

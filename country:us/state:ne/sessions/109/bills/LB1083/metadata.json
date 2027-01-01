@@ -180,8 +180,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 09, 2026",
-    "NE_REF_COM": "Banking, Commerce and Insurance Committee",
-    "NE_PRIORITIZER": "Senator Storer"
+    "NE_REF_COM": "Banking, Commerce and Insurance Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

@@ -489,8 +489,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 04, 2026",
-    "NE_REF_COM": "Revenue Committee",
-    "NE_PRIORITIZER": "Senator Hughes"
+    "NE_REF_COM": "Revenue Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

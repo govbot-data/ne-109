@@ -334,8 +334,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 05, 2026",
-    "NE_REF_COM": "Executive Board",
-    "NE_PRIORITIZER": "Legislative Oversight Committee Committee"
+    "NE_REF_COM": "Executive Board"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

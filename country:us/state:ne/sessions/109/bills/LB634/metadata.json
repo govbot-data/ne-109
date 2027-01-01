@@ -237,8 +237,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "March 06, 2025",
-    "NE_REF_COM": "Executive Board",
-    "NE_PRIORITIZER": "Executive Board"
+    "NE_REF_COM": "Executive Board"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

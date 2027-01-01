@@ -199,8 +199,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 19, 2026",
-    "NE_REF_COM": "Natural Resources Committee",
-    "NE_PRIORITIZER": "Senator Brandt"
+    "NE_REF_COM": "Natural Resources Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

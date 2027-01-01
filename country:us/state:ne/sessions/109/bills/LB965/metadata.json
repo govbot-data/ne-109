@@ -1538,8 +1538,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 23, 2026",
-    "NE_REF_COM": "Judiciary Committee",
-    "NE_PRIORITIZER": "Judiciary Committee"
+    "NE_REF_COM": "Judiciary Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

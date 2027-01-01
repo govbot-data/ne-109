@@ -1145,8 +1145,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 25, 2026",
-    "NE_REF_COM": "Revenue Committee",
-    "NE_PRIORITIZER": "Senator von Gillern"
+    "NE_REF_COM": "Revenue Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

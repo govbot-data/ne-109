@@ -1467,8 +1467,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 24, 2025",
-    "NE_REF_COM": "Business and Labor Committee",
-    "NE_PRIORITIZER": "Senator Strommen"
+    "NE_REF_COM": "Business and Labor Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

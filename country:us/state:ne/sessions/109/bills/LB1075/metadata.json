@@ -1064,8 +1064,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 11, 2026",
-    "NE_REF_COM": "Government, Military and Veterans Affairs Committee",
-    "NE_PRIORITIZER": "Government, Military and Veterans Affairs Committee"
+    "NE_REF_COM": "Government, Military and Veterans Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

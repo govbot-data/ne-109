@@ -163,8 +163,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 12, 2026",
-    "NE_REF_COM": "Executive Board",
-    "NE_PRIORITIZER": "Legislature's Planning Committee"
+    "NE_REF_COM": "Executive Board"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

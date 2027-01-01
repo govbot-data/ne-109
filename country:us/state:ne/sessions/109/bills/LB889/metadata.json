@@ -445,8 +445,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 28, 2026",
-    "NE_REF_COM": "Judiciary Committee",
-    "NE_PRIORITIZER": "Senator Clouse"
+    "NE_REF_COM": "Judiciary Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

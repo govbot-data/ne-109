@@ -145,8 +145,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 17, 2026",
-    "NE_REF_COM": "Urban Affairs Committee",
-    "NE_PRIORITIZER": "Senator Meyer, G."
+    "NE_REF_COM": "Urban Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

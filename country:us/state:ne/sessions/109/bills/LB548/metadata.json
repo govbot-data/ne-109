@@ -524,8 +524,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 19, 2025",
-    "NE_REF_COM": "Natural Resources Committee",
-    "NE_PRIORITIZER": "Senator Lippincott"
+    "NE_REF_COM": "Natural Resources Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

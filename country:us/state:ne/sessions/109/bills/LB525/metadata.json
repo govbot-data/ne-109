@@ -628,8 +628,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 03, 2025",
-    "NE_REF_COM": "Banking, Commerce and Insurance Committee",
-    "NE_PRIORITIZER": "Senator Jacobson"
+    "NE_REF_COM": "Banking, Commerce and Insurance Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

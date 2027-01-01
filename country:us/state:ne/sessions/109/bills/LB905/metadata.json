@@ -400,8 +400,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "February 06, 2026",
-    "NE_REF_COM": "Government, Military and Veterans Affairs Committee",
-    "NE_PRIORITIZER": "Speaker Arch"
+    "NE_REF_COM": "Government, Military and Veterans Affairs Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

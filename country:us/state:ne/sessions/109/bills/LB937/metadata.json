@@ -1414,8 +1414,7 @@
   ],
   "extras": {
     "NE_REF_DATE": "January 20, 2026",
-    "NE_REF_COM": "Education Committee",
-    "NE_PRIORITIZER": "Education Committee"
+    "NE_REF_COM": "Education Committee"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:ne/government",

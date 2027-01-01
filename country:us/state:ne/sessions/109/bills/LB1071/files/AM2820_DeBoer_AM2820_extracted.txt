@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - DeBoer AM2820
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+AM2820 AM2820
+LB1071 LB1071
+MMM - 03/19/2026 MMM - 03/19/2026
+AMENDMENTS TO LB1071
+(Amendments to AM2748)
+Introduced by DeBoer, 10.
+1 1. On page 48, line 24, strike "164,701,204" and insert
+2 "165,151,204"; and in line 29 strike "238,731,429" and insert
+3 "239,181,429".
+4 2. On page 49, line 5, strike "$164,701,204" and insert
+5 "$165,151,204".
+6 3. On page 50, line 11, after "FY2026-27" insert "$450,000 General
+7 Funds and".
+-1-

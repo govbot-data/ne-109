@@ -1,0 +1,1375 @@
+[
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Conrad MO# (withdrawn)",
+  "count": 48,
+  "bills": 13,
+  "notes": [
+   "Conrad MO442 (withdrawn)",
+   "Conrad MO443 (withdrawn)",
+   "Conrad MO444 (withdrawn)",
+   "Conrad MO445 (withdrawn)",
+   "Conrad MO446 (withdrawn)"
+  ],
+  "examples": [
+   "LB1050",
+   "LB1165",
+   "LB1124",
+   "LB935",
+   "LB265"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Enrollment and Review ST# (recorded)",
+  "count": 93,
+  "bills": 92,
+  "notes": [
+   "Enrollment and Review ST84 (recorded)",
+   "Enrollment and Review ST97 (recorded)",
+   "Enrollment and Review ST23 (recorded)",
+   "Enrollment and Review ST30 (recorded)",
+   "Enrollment and Review ST51 (recorded)"
+  ],
+  "examples": [
+   "LB1135",
+   "LB1165",
+   "LB287",
+   "LB288",
+   "LB397"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Raybould MO# (failed)",
+  "count": 7,
+  "bills": 4,
+  "notes": [
+   "Raybould MO576 (failed)",
+   "Raybould MO574 (failed)",
+   "Raybould MO577 (failed)",
+   "Raybould MO581 (failed)",
+   "Raybould MO143 (failed)"
+  ],
+  "examples": [
+   "LB1050",
+   "LB113",
+   "LB258",
+   "LB455"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "McKinney MO# (withdrawn)",
+  "count": 32,
+  "bills": 11,
+  "notes": [
+   "McKinney MO514 (withdrawn)",
+   "McKinney MO515 (withdrawn)",
+   "McKinney MO516 (withdrawn)",
+   "McKinney MO505 (withdrawn)",
+   "McKinney MO506 (withdrawn)"
+  ],
+  "examples": [
+   "LB1135",
+   "LB1114",
+   "LB967",
+   "LB525",
+   "LB653"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Conrad MO# (failed)",
+  "count": 21,
+  "bills": 11,
+  "notes": [
+   "Conrad MO379 (failed)",
+   "Conrad MO380 (failed)",
+   "Conrad MO485 (failed)",
+   "Conrad MO488 (failed)",
+   "Conrad MO487 (failed)"
+  ],
+  "examples": [
+   "LB1165",
+   "LB1124",
+   "LB795",
+   "LB935",
+   "LB513"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Speaker Arch MO# (prevailed)",
+  "count": 7,
+  "bills": 4,
+  "notes": [
+   "Speaker Arch MO244 (prevailed)",
+   "Speaker Arch MO225 (prevailed)",
+   "Speaker Arch MO517 (prevailed)",
+   "Speaker Arch MO231 (prevailed)",
+   "Speaker Arch MO245 (prevailed)"
+  ],
+  "examples": [
+   "LB261",
+   "LB1071",
+   "LB264",
+   "LB1072"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Bostar MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Bostar MO571 (prevailed)",
+   "Bostar MO253 (prevailed)"
+  ],
+  "examples": [
+   "LB1096A",
+   "LB608A"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, M. MO# (failed)",
+  "count": 18,
+  "bills": 14,
+  "notes": [
+   "Cavanaugh, M. MO579 (failed)",
+   "Cavanaugh, M. MO385 (failed)",
+   "Cavanaugh, M. MO59 (failed)",
+   "Cavanaugh, M. MO544 (failed)",
+   "Cavanaugh, M. MO72 (failed)"
+  ],
+  "examples": [
+   "LB1050",
+   "LB538",
+   "LB168",
+   "LB921",
+   "LB245"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Clements MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Clements MO405 (prevailed)",
+   "Clements MO554 (prevailed)"
+  ],
+  "examples": [
+   "LB1260",
+   "LB867A"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hardin MO# (prevailed)",
+  "count": 4,
+  "bills": 4,
+  "notes": [
+   "Hardin MO34 (prevailed)",
+   "Hardin MO32 (prevailed)",
+   "Hardin MO43 (prevailed)",
+   "Hardin MO33 (prevailed)"
+  ],
+  "examples": [
+   "LR10CA",
+   "LB331",
+   "LB333",
+   "LR11CA"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "McKinney MO# (failed)",
+  "count": 7,
+  "bills": 5,
+  "notes": [
+   "McKinney MO281 (failed)",
+   "McKinney MO414 (failed)",
+   "McKinney MO415 (failed)",
+   "McKinney MO181 (failed)",
+   "McKinney MO110 (failed)"
+  ],
+  "examples": [
+   "LB287",
+   "LB795",
+   "LB322",
+   "LB415",
+   "LB644"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Murman MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Murman MO582 (failed)"
+  ],
+  "examples": [
+   "LB1050"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Raybould MO# (out of order)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Raybould MO578 (out of order)",
+   "Raybould MO77 (out of order)"
+  ],
+  "examples": [
+   "LB1050",
+   "LB455"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, M. MO# (withdrawn)",
+  "count": 30,
+  "bills": 18,
+  "notes": [
+   "Cavanaugh, M. MO86 (withdrawn)",
+   "Cavanaugh, M. MO249 (withdrawn)",
+   "Cavanaugh, M. MO68 (withdrawn)",
+   "Cavanaugh, M. MO57 (withdrawn)",
+   "Cavanaugh, M. MO58 (withdrawn)"
+  ],
+  "examples": [
+   "LB376",
+   "LB168",
+   "LB346",
+   "LB306",
+   "LB319"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Dungan MO# (failed)",
+  "count": 15,
+  "bills": 9,
+  "notes": [
+   "Dungan MO561 (failed)",
+   "Dungan MO421 (failed)",
+   "Dungan MO422 (failed)",
+   "Dungan MO288 (failed)",
+   "Dungan MO291 (failed)"
+  ],
+  "examples": [
+   "LB1126",
+   "LB795",
+   "LB306",
+   "LB316",
+   "LB170"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hardin MO# (withdrawn)",
+  "count": 3,
+  "bills": 1,
+  "notes": [
+   "Hardin MO325 (withdrawn)",
+   "Hardin MO324 (withdrawn)",
+   "Hardin MO322 (withdrawn)"
+  ],
+  "examples": [
+   "LB538"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Dungan MO# (not considered)",
+  "count": 3,
+  "bills": 2,
+  "notes": [
+   "Dungan MO412 (not considered)",
+   "Dungan MO413 (not considered)",
+   "Dungan MO558 (not considered)"
+  ],
+  "examples": [
+   "LB795",
+   "LB1075"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, M. MO# (not considered)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Cavanaugh, M. MO75 (not considered)"
+  ],
+  "examples": [
+   "LB376"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "DeKay MO# (prevailed)",
+  "count": 3,
+  "bills": 3,
+  "notes": [
+   "DeKay MO434 (prevailed)",
+   "DeKay MO404 (prevailed)",
+   "DeKay MO199 (prevailed)"
+  ],
+  "examples": [
+   "LB795",
+   "LB1239",
+   "LB246"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Guereca, #, Chairman Enrollment and Review ST# (recorded)",
+  "count": 4,
+  "bills": 4,
+  "notes": [
+   "Guereca, 7, Chairman Enrollment and Review ST55 (recorded)",
+   "Guereca, 7, Chairman Enrollment and Review ST54 (recorded)",
+   "Guereca, 7, Chairman Enrollment and Review ST56 (recorded)",
+   "Guereca, 7, Chairman Enrollment and Review ST50 (recorded)"
+  ],
+  "examples": [
+   "LB795",
+   "LB548",
+   "LB807",
+   "LB110"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "McKinney MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "McKinney MO565 (prevailed)",
+   "McKinney MO575 (prevailed)"
+  ],
+  "examples": [
+   "LB1114",
+   "LB962A"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Sorrentino MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Sorrentino MO489 (failed)"
+  ],
+  "examples": [
+   "LB1124"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Holdcroft MO# (withdrawn)",
+  "count": 12,
+  "bills": 2,
+  "notes": [
+   "Holdcroft MO16 (withdrawn)",
+   "Holdcroft MO17 (withdrawn)",
+   "Holdcroft MO18 (withdrawn)",
+   "Holdcroft MO19 (withdrawn)",
+   "Holdcroft MO20 (withdrawn)"
+  ],
+  "examples": [
+   "LB512",
+   "LB213"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, J. MO# (withdrawn)",
+  "count": 4,
+  "bills": 4,
+  "notes": [
+   "Cavanaugh, J. MO329 (withdrawn)",
+   "Cavanaugh, J. MO236 (withdrawn)",
+   "Cavanaugh, J. MO557 (withdrawn)",
+   "Cavanaugh, J. MO94 (withdrawn)"
+  ],
+  "examples": [
+   "LB265",
+   "LB608",
+   "LB1075",
+   "LB230"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, M. MO# (prevailed)",
+  "count": 7,
+  "bills": 7,
+  "notes": [
+   "Cavanaugh, M. MO363 (prevailed)",
+   "Cavanaugh, M. MO206 (prevailed)",
+   "Cavanaugh, M. MO207 (prevailed)",
+   "Cavanaugh, M. MO60 (prevailed)",
+   "Cavanaugh, M. MO364 (prevailed)"
+  ],
+  "examples": [
+   "LB774",
+   "LB676",
+   "LB215",
+   "LB113",
+   "LB775"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Conrad MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Conrad MO339 (prevailed)"
+  ],
+  "examples": [
+   "LB265"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Spivey MO# (withdrawn)",
+  "count": 10,
+  "bills": 3,
+  "notes": [
+   "Spivey MO261 (withdrawn)",
+   "Spivey MO262 (withdrawn)",
+   "Spivey MO263 (withdrawn)",
+   "Spivey MO264 (withdrawn)",
+   "Spivey MO265 (withdrawn)"
+  ],
+  "examples": [
+   "LB306",
+   "LB632",
+   "LB530"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Rountree MO# (failed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Rountree MO259 (failed)",
+   "Rountree MO584 (failed)"
+  ],
+  "examples": [
+   "LB319",
+   "LB839"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Murman MO# (prevailed)",
+  "count": 3,
+  "bills": 3,
+  "notes": [
+   "Murman MO552 (prevailed)",
+   "Murman MO573 (prevailed)",
+   "Murman MO335 (prevailed)"
+  ],
+  "examples": [
+   "LB1050A",
+   "LB937A",
+   "LB306A"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, J. MO# (failed)",
+  "count": 10,
+  "bills": 6,
+  "notes": [
+   "Cavanaugh, J. MO234 (failed)",
+   "Cavanaugh, J. MO62 (failed)",
+   "Cavanaugh, J. MO208 (failed)",
+   "Cavanaugh, J. MO63 (failed)",
+   "Cavanaugh, J. MO210 (failed)"
+  ],
+  "examples": [
+   "LB608",
+   "LB316",
+   "LB1075",
+   "LB1256",
+   "LB230"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Ibach MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Ibach MO151 (prevailed)",
+   "Ibach MO36 (prevailed)"
+  ],
+  "examples": [
+   "LB646",
+   "LB708"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Storer MO# (withdrawn)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Storer MO280 (withdrawn)"
+  ],
+  "examples": [
+   "LB646"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Storm MO# (failed)",
+  "count": 2,
+  "bills": 1,
+  "notes": [
+   "Storm MO165 (failed)",
+   "Storm MO276 (failed)"
+  ],
+  "examples": [
+   "LB677"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hansen MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Hansen MO278 (failed)"
+  ],
+  "examples": [
+   "LB677"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hansen MO# (not considered)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Hansen MO184 (not considered)"
+  ],
+  "examples": [
+   "LB677"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Kauth MO# (prevailed)",
+  "count": 9,
+  "bills": 6,
+  "notes": [
+   "Kauth MO212 (prevailed)",
+   "Kauth MO306 (prevailed)",
+   "Kauth MO350 (prevailed)",
+   "Kauth MO348 (prevailed)",
+   "Kauth MO308 (prevailed)"
+  ],
+  "examples": [
+   "LB316",
+   "LR294",
+   "LB729",
+   "LB316A",
+   "LB89"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Cavanaugh, J. MO# (not considered)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Cavanaugh, J. MO64 (not considered)"
+  ],
+  "examples": [
+   "LB316"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Spivey MO# (failed)",
+  "count": 3,
+  "bills": 2,
+  "notes": [
+   "Spivey MO87 (failed)",
+   "Spivey MO89 (failed)",
+   "Spivey MO389 (failed)"
+  ],
+  "examples": [
+   "LB632",
+   "LB669"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hansen MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Hansen MO179 (prevailed)"
+  ],
+  "examples": [
+   "LB632"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Raybould MO# (prevailed)",
+  "count": 7,
+  "bills": 4,
+  "notes": [
+   "Raybould MO46 (prevailed)",
+   "Raybould MO150 (prevailed)",
+   "Raybould MO222 (prevailed)",
+   "Raybould MO221 (prevailed)",
+   "Raybould MO395 (prevailed)"
+  ],
+  "examples": [
+   "LB675",
+   "LB258",
+   "LB605",
+   "LB791"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Brandt MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Brandt MO275 (failed)"
+  ],
+  "examples": [
+   "LB170"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Brandt MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Brandt MO273 (prevailed)",
+   "Brandt MO42 (prevailed)"
+  ],
+  "examples": [
+   "LB170",
+   "LB695"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Clements MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Clements MO252 (failed)"
+  ],
+  "examples": [
+   "LB468"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Jacobson MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Jacobson MO555 (prevailed)",
+   "Jacobson MO247 (prevailed)"
+  ],
+  "examples": [
+   "LB525A",
+   "LB415"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Rountree MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Rountree MO31 (prevailed)"
+  ],
+  "examples": [
+   "LB574"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Guereca MO# (withdrawn)",
+  "count": 3,
+  "bills": 1,
+  "notes": [
+   "Guereca MO400 (withdrawn)",
+   "Guereca MO401 (withdrawn)",
+   "Guereca MO402 (withdrawn)"
+  ],
+  "examples": [
+   "LB429"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Dungan MO# (withdrawn)",
+  "count": 2,
+  "bills": 1,
+  "notes": [
+   "Dungan MO559 (withdrawn)",
+   "Dungan MO567 (withdrawn)"
+  ],
+  "examples": [
+   "LB1075"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Ballard MO# (prevailed)",
+  "count": 4,
+  "bills": 2,
+  "notes": [
+   "Ballard MO256 (prevailed)",
+   "Ballard MO137 (prevailed)",
+   "Ballard MO248 (prevailed)",
+   "Ballard MO327 (prevailed)"
+  ],
+  "examples": [
+   "LB258",
+   "LB415"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Holdcroft MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Holdcroft MO349 (prevailed)"
+  ],
+  "examples": [
+   "LB766"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Sorrentino MO# (not considered)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Sorrentino MO279 (not considered)"
+  ],
+  "examples": [
+   "LB258"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "DeBoer MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "DeBoer MO566 (prevailed)"
+  ],
+  "examples": [
+   "LB1032A"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "von Gillern MO# (prevailed)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "von Gillern MO343 (prevailed)",
+   "von Gillern MO520 (prevailed)"
+  ],
+  "examples": [
+   "LB647",
+   "LB901"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "DeBoer MO# (withdrawn)",
+  "count": 7,
+  "bills": 1,
+  "notes": [
+   "DeBoer MO532 (withdrawn)",
+   "DeBoer MO533 (withdrawn)",
+   "DeBoer MO534 (withdrawn)",
+   "DeBoer MO535 (withdrawn)",
+   "DeBoer MO536 (withdrawn)"
+  ],
+  "examples": [
+   "LB304"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hunt MO# (failed)",
+  "count": 7,
+  "bills": 3,
+  "notes": [
+   "Hunt MO171 (failed)",
+   "Hunt MO172 (failed)",
+   "Hunt MO4 (failed)",
+   "Hunt MO185 (failed)",
+   "Hunt MO5 (failed)"
+  ],
+  "examples": [
+   "LB669",
+   "LB89",
+   "LB383"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hunt MO# (out of order)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Hunt MO173 (out of order)"
+  ],
+  "examples": [
+   "LB669"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Juarez MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Juarez MO391 (failed)"
+  ],
+  "examples": [
+   "LB669"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Storer MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Storer MO393 (failed)"
+  ],
+  "examples": [
+   "LB669"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "von Gillern MO# (withdrawn)",
+  "count": 10,
+  "bills": 3,
+  "notes": [
+   "von Gillern MO546 (withdrawn)",
+   "von Gillern MO157 (withdrawn)",
+   "von Gillern MO156 (withdrawn)",
+   "von Gillern MO155 (withdrawn)",
+   "von Gillern MO154 (withdrawn)"
+  ],
+  "examples": [
+   "LB901",
+   "LB650",
+   "LR20CA"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hughes MO# (withdrawn)",
+  "count": 3,
+  "bills": 1,
+  "notes": [
+   "Hughes MO310 (withdrawn)",
+   "Hughes MO311 (withdrawn)",
+   "Hughes MO312 (withdrawn)"
+  ],
+  "examples": [
+   "LB303"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Kauth MO# (withdrawn)",
+  "count": 3,
+  "bills": 1,
+  "notes": [
+   "Kauth MO123 (withdrawn)",
+   "Kauth MO124 (withdrawn)",
+   "Kauth MO125 (withdrawn)"
+  ],
+  "examples": [
+   "LB530"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Bosn MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Bosn MO216 (prevailed)"
+  ],
+  "examples": [
+   "LB530"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Brandt MO# (withdrawn)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Brandt MO272 (withdrawn)"
+  ],
+  "examples": [
+   "LB48"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Lonowski MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Lonowski MO25 (prevailed)"
+  ],
+  "examples": [
+   "LB418"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Moser MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Moser MO26 (prevailed)"
+  ],
+  "examples": [
+   "LB714"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hunt MO# (not considered)",
+  "count": 4,
+  "bills": 1,
+  "notes": [
+   "Hunt MO6 (not considered)",
+   "Hunt MO189 (not considered)",
+   "Hunt MO190 (not considered)",
+   "Hunt MO191 (not considered)"
+  ],
+  "examples": [
+   "LB89"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "DeBoer MO# (failed)",
+  "count": 3,
+  "bills": 1,
+  "notes": [
+   "DeBoer MO106 (failed)",
+   "DeBoer MO180 (failed)",
+   "DeBoer MO107 (failed)"
+  ],
+  "examples": [
+   "LB322"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hallstrom MO# (prevailed)",
+  "count": 3,
+  "bills": 2,
+  "notes": [
+   "Hallstrom MO41 (prevailed)",
+   "Hallstrom MO61 (prevailed)",
+   "Hallstrom MO553 (prevailed)"
+  ],
+  "examples": [
+   "LB229",
+   "LB803"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Clouse MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Clouse MO182 (prevailed)"
+  ],
+  "examples": [
+   "LB322"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Arch MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Arch MO527 (failed)"
+  ],
+  "examples": [
+   "LB1071"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Lippincott MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Lippincott MO158 (failed)"
+  ],
+  "examples": [
+   "LB3"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Raybould MO# (withdrawn)",
+  "count": 2,
+  "bills": 2,
+  "notes": [
+   "Raybould MO583 (withdrawn)",
+   "Raybould MO78 (withdrawn)"
+  ],
+  "examples": [
+   "LB834",
+   "LB455"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Speaker Arch MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Speaker Arch MO548 (failed)"
+  ],
+  "examples": [
+   "LB1071"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Fredrickson MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Fredrickson MO586 (failed)"
+  ],
+  "examples": [
+   "LB929"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Guereca MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Guereca MO587 (failed)"
+  ],
+  "examples": [
+   "LB878"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Spivey MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Spivey MO403 (prevailed)"
+  ],
+  "examples": [
+   "LB1156"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hallstrom MO# (failed)",
+  "count": 2,
+  "bills": 1,
+  "notes": [
+   "Hallstrom MO359 (failed)",
+   "Hallstrom MO360 (failed)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Dorn MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Dorn MO30 (prevailed)"
+  ],
+  "examples": [
+   "LB577"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Hallstrom MO# (withdrawn)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Hallstrom MO361 (withdrawn)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Storer MO# (prevailed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Storer MO498 (prevailed)"
+  ],
+  "examples": [
+   "LB816"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Wordekemper MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Wordekemper MO551 (failed)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Wordekemper MO# (out of order)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Wordekemper MO282 (out of order)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Wordekemper MO# (withdrawn)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Wordekemper MO283 (withdrawn)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ },
+ {
+  "night": "2027-01-02",
+  "state": "ne",
+  "session": "109",
+  "documents_no_rule": "Wordekemper MO# Hallstrom MO# (failed)",
+  "count": 1,
+  "bills": 1,
+  "notes": [
+   "Wordekemper MO284 Hallstrom MO359 (failed)"
+  ],
+  "examples": [
+   "LB400"
+  ]
+ }
+]

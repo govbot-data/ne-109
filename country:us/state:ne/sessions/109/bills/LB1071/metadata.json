@@ -1631,6 +1631,7 @@
     "logs_latest_update": "2026-07-21T17:42:33Z",
     "text_extraction_latest_update": "2027-01-01T13:57:31.241768Z",
     "text_extraction_from_logs_update": "2026-07-21T17:42:33Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "ne/109:2027-01-02-ne-settings"
   }
 }

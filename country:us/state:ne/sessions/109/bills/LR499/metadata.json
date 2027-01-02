@@ -106,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T07:34:49Z",
     "text_extraction_latest_update": "2026-12-12T21:08:56.797463Z",
-    "text_extraction_from_logs_update": "2026-07-26T07:34:49Z"
+    "text_extraction_from_logs_update": "2026-07-26T07:34:49Z",
+    "substance_rebuild": "ne/109:2027-01-02-ne-settings"
   }
 }

@@ -111,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-27T19:05:56Z",
     "text_extraction_latest_update": "2026-12-12T21:06:25.502753Z",
-    "text_extraction_from_logs_update": "2026-08-27T19:05:56Z"
+    "text_extraction_from_logs_update": "2026-08-27T19:05:56Z",
+    "substance_rebuild": "ne/109:2027-01-02-ne-settings"
   }
 }
